@@ -276,79 +276,79 @@ const series = [
             "numero": 40,
             "titulo": "Kakashi e Orochimaru Cara a Cara",
             "imagem": "https://image.tmdb.org/t/p/w500/ttIRnPMOec3EeQ6DScu0SR2OtnW.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/40"
           },
           {
             "numero": 41,
             "titulo": "Explosão Kunoichi, As Rivais se Enfrentam!",
             "imagem": "https://image.tmdb.org/t/p/w500/3kBlIN2qODUZrcu2POv2mG3l2dZ.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/41"
           },
           {
             "numero": 42,
             "titulo": "A Batalha Final: Cha!",
             "imagem": "https://image.tmdb.org/t/p/w500/mje94QnuzJ0i3E9T41Et5wP5ws.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/42"
           },
           {
             "numero": 43,
             "titulo": "A Kunoichi Assassina e o Tremulo Shikamaru",
             "imagem": "https://image.tmdb.org/t/p/w500/cfyppAV2k3JNOk2w3OSNpy3iXSd.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/43"
           },
           {
             "numero": 44,
             "titulo": "Akamaru se Revela: Quem é o Melhor Cachorro?",
             "imagem": "https://image.tmdb.org/t/p/w500/99FrIir3fl2I4THjM8SMvmSj3MI.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/44"
           },
           {
             "numero": 45,
             "titulo": "Ataque Surpresa: A Arma Secreta de Naruto!",
             "imagem": "https://image.tmdb.org/t/p/w500/bE7SGcJpYQ7nQOgepW8awRopLbC.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/45"
           },
           {
             "numero": 46,
             "titulo": "Batalha Byakugan: Hinata Ganha Coragem!",
             "imagem": "https://image.tmdb.org/t/p/w500/799bK1KRz4M2YrMGyXI1Y1VZmhX.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/46"
           },
           {
             "numero": 47,
             "titulo": "Uma Derrota Digna!!",
             "imagem": "https://image.tmdb.org/t/p/w500/hgUDkVN629NTuACZK4ucL24H7ij.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/47"
           },
           {
             "numero": 48,
             "titulo": "Gaara Contra Rock Lee: O Poder da Juventude Explode!",
             "imagem": "https://image.tmdb.org/t/p/w500/by1hzL5jaQ5AgdP2pxYuPnLbKLo.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/48"
           },
           {
             "numero": 49,
             "titulo": "A Força Oculta de Lee: Um Jutsu Secreto Proibido!",
             "imagem": "https://image.tmdb.org/t/p/w500/kc18Rwed6GBPz7EdwRTedULhsF0.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/49"
           },
           {
             "numero": 50,
             "titulo": "O Quinto Portão: Um Ninja Esplêndido Nasce!!",
             "imagem": "https://image.tmdb.org/t/p/w500/4gpJWjIQqI9bxhzupttFUdycU6m.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/50"
           },
           {
             "numero": 51,
             "titulo": "Uma Sombra na Escuridão: O Perigo se Aproxima de Sasuke!",
             "imagem": "https://image.tmdb.org/t/p/w500/eHcbJbaAc9jn7h5BZivDtJzjnyt.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/51"
           },
           {
             "numero": 52,
             "titulo": "Ebisu Volta: O Treinamento Mais Duro de Naruto!",
             "imagem": "https://image.tmdb.org/t/p/w500/rf92mvS6qERp44wplipu4sZUWXZ.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/52"
           }
         ]
       },
