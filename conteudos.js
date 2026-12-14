@@ -42,7 +42,7 @@ const series = [
             "numero": 1,
             "titulo": "Naruto Uzumaki Chegando!",
             "imagem": "https://image.tmdb.org/t/p/w500/7xOP0rKDniTZKEaRM7seKfY9SG8.jpg",
-            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/1"
+            "video": "https://vod-limit-02.playspelis.com/e0706953bf3f71f183a74176c1c20102/2ee1a190101a40a6b499556ac6376082-microframe-sd.m3u8"
           },
           {
             "numero": 2,
