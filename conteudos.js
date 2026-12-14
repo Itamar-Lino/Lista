@@ -360,13 +360,13 @@ const series = [
             "numero": 53,
             "titulo": "Após Muito Tempo: Jiraiya Retorna!",
             "imagem": "https://image.tmdb.org/t/p/w500/ysw0MdJNERzxDfweMrvnNPhaCaR.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/53"
           },
           {
             "numero": 54,
             "titulo": "Jutsu de Invocação: A Sabedoria do Sábio Sapo!!",
             "imagem": "https://image.tmdb.org/t/p/w500/eNydUbgt967IIM5p5Kp10F16XlU.jpg",
-            "video": ""
+            "video": "https://video.playspelis.com/pt/detail/drama/cPVtHzJT6Eo61tycrRTLI-Naruto/54"
           },
           {
             "numero": 55,
