@@ -12,7 +12,7 @@ const series = [
       "Action & Adventure",
       "Sci-Fi & Fantasy"
     ],
-    "nota": 8.4,
+    "nota": 8.359,
     "capa": "https://image.tmdb.org/t/p/w500/9ptbVZpKNy5NY9D4zq4KGiYWRQY.jpg",
     "fundo": "https://image.tmdb.org/t/p/w1280/mpsYIytXhDXjI9yYC1Fp1S3PxsS.jpg",
     "temporadas": [
